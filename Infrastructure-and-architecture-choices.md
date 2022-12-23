@@ -21,19 +21,34 @@ The following Sequence Diagram has been given after some reflection at the start
 
 ### Label Detector Microservice
 
+![image](https://user-images.githubusercontent.com/45587342/209367213-7390c278-3196-4555-9782-c44bce4d4a10.png)
+
+***/controller :*** Contains the controller layer of our microservice.
+
+***/dto :*** Contains the DTO of ou microservice.
+
+***/service :*** Contains our microservice implementation.
+
+***/service/exceptions :*** Contains custom exceptions used in implementation.
+
+
 ### Data Object Microservice
+
+![image](https://user-images.githubusercontent.com/45587342/209366172-64409580-7c83-41e6-8e46-35ea38b61f86.png)
+
+***/controller :*** Contains the controller layer of our microservice.
+
+***/dto :*** Contains the DTO of ou microservice.
+
+***/service :*** Contains our microservice implementation.
+
+***/service/exceptions :*** Contains custom exceptions used in implementation.
+
 
 ### Main
 
-![image](https://user-images.githubusercontent.com/45587342/200819487-9a290e1f-2691-43d9-a54e-4a8795ae7314.png)
+![image](https://user-images.githubusercontent.com/45587342/209367385-169ddc16-b0ce-4b4b-86e5-2cee4c6a91cf.png)
+
+***/scenarios :*** Contains 3 different testing scenarios
 
 
-***/docs :*** Contains a generated javadoc
-
-***/client :*** Contains everything of the AWS client (login with the credentials and so on...)
-
-***/helpers :*** Contains Helper implementation for managing buckets, label detectors and so on...
-
-***/helpers/data_object :*** Helpers to manage the bucket (CRUD) and publish a link.
-
-***/helpers/label_detector :*** Helpers to manage the label requests (asking for a request and getting result)
