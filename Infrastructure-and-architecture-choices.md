@@ -45,7 +45,7 @@ The following Sequence Diagram has been given after some reflection at the start
 ***/service/exceptions :*** Contains custom exceptions used in implementation.
 
 
-### Main
+### Main ([LINK](https://github.com/Lange-Vecerina/AMT_TEAM04-Project_API))
 
 ![image](https://user-images.githubusercontent.com/45587342/209367385-169ddc16-b0ce-4b4b-86e5-2cee4c6a91cf.png)
 
