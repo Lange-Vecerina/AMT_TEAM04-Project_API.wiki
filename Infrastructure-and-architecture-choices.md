@@ -19,7 +19,7 @@ The following Sequence Diagram has been given after some reflection at the start
 
 ## Project File architecture
 
-### Label Detector Microservice
+### Label Detector Microservice ([LINK](https://github.com/Lange-Vecerina/AMT_TEAM04-Project_LabelDetector))
 
 ![image](https://user-images.githubusercontent.com/45587342/209367213-7390c278-3196-4555-9782-c44bce4d4a10.png)
 
@@ -32,7 +32,7 @@ The following Sequence Diagram has been given after some reflection at the start
 ***/service/exceptions :*** Contains custom exceptions used in implementation.
 
 
-### Data Object Microservice
+### Data Object Microservice ([LINK](https://github.com/Lange-Vecerina/AMT_TEAM04-Project_DataObject))
 
 ![image](https://user-images.githubusercontent.com/45587342/209366172-64409580-7c83-41e6-8e46-35ea38b61f86.png)
 
