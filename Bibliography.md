@@ -22,3 +22,23 @@
 
 [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
+[Microservice architecture](https://medium.com/learnwithnk/best-practices-in-spring-boot-project-structure-layers-of-microservice-versioning-in-api-cadf62bd3459)
+
+[Restful naming](https://restfulapi.net/resource-naming/)
+
+[Restful architectural constraints](https://restfulapi.net/rest-architectural-constraints/)
+
+[Http methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
+
+[API design](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/api-design)
+
+[Docker best practice](https://docs.docker.com/develop/dev-best-practices/)
+
+[Docker secrets](https://docs.docker.com/engine/swarm/secrets/)
+
+[Docker run tests](https://docs.docker.com/language/java/run-tests/)
+
+[Docker and github actions](https://docs.docker.com/language/java/configure-ci-cd/)
+
+
+
